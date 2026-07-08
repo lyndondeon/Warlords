@@ -126,4 +126,4 @@ This project is open for learning and personal use.
 
 ---
 
-© 2026 Welcome! Timekeeper Application. All rights reserved
+© 2026 Warlords. All rights reserved

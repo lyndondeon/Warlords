@@ -1,129 +1,81 @@
-# ⚔️ Warlords
+# 🚀 Warlords Update
 
-**Warlords** is a text-based adventure RPG where players explore different areas, battle monsters and powerful bosses, climb the Endless Tower, collect loot, and strengthen their characters. Every decision shapes the adventure, making each journey unique. Designed as a simple yet engaging RPG, Warlords is perfect for players looking for a fun game to enjoy in their spare time.
-
----
-
-## ✨ Features
-
-- 🗡️ Turn-based text adventure gameplay
-- 👤 Character creation system
-- 👹 Fight monsters and powerful bosses
-- 🏰 Climb the Endless Tower
-- 🎒 Collect loot and become stronger
-- 📜 Event log system
-- ⚡ Dynamic action selection
-- 🛠️ Easily expandable using models
+This update introduces the first version of the combat system, new monsters, a rarity system, and several improvements to character and monster progression.
 
 ---
 
-# 🚀 Latest Release
+## ✨ New Features
 
-## Character Creation
-- Create your own character before starting the adventure.
-- Choose from multiple playable classes.
+### 👹 New Monsters
+Four monsters have been added to the game:
 
-## Project Structure
-The project is organized into separate folders for better maintainability.
+- 🟢 Slime
+- 🧟 Zombie
+- 🐺 Wolf
+- 🏴 Bandits
 
-```
-Warlords
-│
-├── Forms
-├── Models
-├── Enums
-├── Resources
-└── ...
-```
+Each monster has its own stats, description, and rarity.
 
 ---
 
-## Basic Functions
+### 💎 Rarity System
+A new monster rarity system has been introduced.
 
-### Action Log
-- Displays available character actions in `lbActionLogs`.
-- Actions can be selected using the option buttons.
+Available rarities:
 
-### Event Log
-- Displays story progression and combat events.
-- Saves previous event logs during gameplay.
+- ⚪ Common
+- 🟢 Uncommon
+- 🟣 Rare
+- 🟠 Mythical
+- 🔴 Boss
 
----
-
-## Playable Classes
-
-- 🏹 Archer
-- 🗡️ Assassin
-- 🛡️ Paladin
-- ✨ Priest
-- ⚔️ Warrior
-- 🔥 Wizard
-
-Each class has its own:
-- Stats
-- Skills
-- Playstyle
+Monster rarity now affects their overall strength and combat difficulty.
 
 ---
 
-## Adjustable Game Data
+### ⚔️ Battle System
+The combat system has been improved with dynamic encounters.
 
-The game is designed to be easy to expand.
+Features include:
 
-### Monsters
-- Add new monsters through the Models folder.
-- Customize monster stats and descriptions.
-
-### Skills
-- Add new skills.
-- Configure skill effects.
-- Configure skill types.
-
-### Characters
-- Modify existing classes.
-- Create new playable classes.
-- Adjust stats without changing the game logic.
+- Level-based monster encounters
+- Monster stats scaled by rarity
+- Improved battle balancing
 
 ---
 
-## Planned Features
+### 📈 Character & Monster Stat Revamp
+Character and monster stats have been rebalanced.
 
-- Inventory System
-- Equipment System
-- Shops
-- Save & Load Game
-- Quests
-- NPC Interactions
-- Random Events
-- Crafting
-- Dungeons
-- Endless Tower Progression
-- Boss Raids
-- Achievements
+Changes include:
+
+- Base HP adjusted to **100**
+- Added Attack Multiplier
+- Added Defense Multiplier
+- Improved overall stat scaling
 
 ---
 
-## Built With
+## 🔧 Improvements
 
-- C#
-- Windows Forms (.NET)
-- Visual Studio
+### ❤️ UI Improvements
+- Added HP Progress Bars for players and monsters
+- Added Mana Progress Bars for players
 
----
+### 🗂️ New Models
+- Added Player Skill Model
+- Added Monster Skill Model
 
-## Project Status
-
-🚧 Active Development
-
-Warlords is currently under development. More content, mechanics, monsters, skills, and gameplay features will be added in future updates.
+These models make it easier to create and manage new skills in future updates.
 
 ---
 
-## License
+## 🛠️ Other Changes
 
-This project is open for learning and personal use.
-
+- Improved overall project structure
+- Refactored battle-related code for better scalability
+- Prepared the project for future content such as additional monsters, skills, and bosses
 
 ---
 
-© 2026 Warlords. All rights reserved
+Thank you for playing **Warlords!** More content and gameplay improvements are coming in future updates.

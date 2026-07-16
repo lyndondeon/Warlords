@@ -1,0 +1,112 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+using Warlords.Enum;
+
+namespace Warlords.Models
+{
+    public class clsMonsterStats
+    {
+        public static List<clsMonster> GetAllMonsters()
+        {
+            return new List<clsMonster>()
+            {
+                CreateSlime(),
+                CreateZombie(),
+                CreateBandits(),
+                CreateWolf(),
+            };
+        }
+
+
+        public static clsMonster CreateSlime()
+        {
+            return new clsMonster(
+                "Slime",
+                "A weak gelatinous creature that lurks in the wild.",
+                clsEnumRarity.Common,
+                1, // Level
+                2, // Base Attack
+                2, // Base Defense
+                3, // Base Speed
+                100, // Base HP
+                "Magic",
+                2, // Exp
+                "Slime Eye, Slime, Gold",
+                clsMonsterSkillsStats.CreateSlimeSkills(),
+
+                2, // Growth Attack
+                2, // Growth Defense
+                2, // Growth Speed
+                2); // Growth HP
+                
+        }
+
+        public static clsMonster CreateZombie()
+        {
+            return new clsMonster(
+                "Zombie",
+                "A mindless corpse that wanders in search of prey.",
+                clsEnumRarity.Common,
+                1,
+                3,
+                5,
+                3,
+                100,
+                "Physical",
+                1,
+                "Cloth, Stone, Gold",
+                clsMonsterSkillsStats.CreateZombieSkills(),
+
+                2, // Growth Attack
+                2, // Growth  Defense
+                2, // Growth Speed
+                2); // Growth HP
+        }
+
+        public static clsMonster CreateWolf()
+        {
+            return new clsMonster(
+                "Wolf",
+                "A wild beast that attacks with speed and sharp fangs.",
+                clsEnumRarity.Common,
+                1,
+                4,
+                3,
+                6,
+                100,
+                "Physical",
+                1,
+                "Wolf Fur, Fang Tooth, Gold",
+                clsMonsterSkillsStats.CreateWolfSkills(),
+
+                2, // Growth Attack
+                2, // Growth  Defense
+                2, // Growth Speed
+                2); // Growth HP
+        }
+
+        public static clsMonster CreateBandits()
+        {
+            return new clsMonster(
+                "Bandit",
+                "Outlaws who ambush travelers for gold and supplies.",
+                clsEnumRarity.Common,
+                1,
+                6,
+                4,
+                5,
+                100,
+                "Physical",
+                1,
+                "Gold, Wood, Common Bow",
+                clsMonsterSkillsStats.CreateBanditSkills(),
+
+                2, // Growth Attack
+                2, // Growth  Defense
+                2, // Growth Speed
+                2); // Growth HP
+        }
+
+    }
+}

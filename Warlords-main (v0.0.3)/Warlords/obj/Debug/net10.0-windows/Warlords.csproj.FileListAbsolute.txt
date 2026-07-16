@@ -1,0 +1,63 @@
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmCharacterCreation.resources
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmLogin.resources
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmRegister.resources
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.csproj.GenerateResource.cache
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.AssemblyInfoInputs.cache
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.AssemblyInfo.cs
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.csproj.CoreCompileInputs.cache
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.exe
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.deps.json
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.runtimeconfig.json
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.pdb
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\refint\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.pdb
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.genruntimeconfig.cache
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\ref\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.Properties.Resources.resources
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmDashboard.resources
+C:\Users\jose.lyndon\source\repos\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmHub.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.exe
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.deps.json
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.runtimeconfig.json
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.pdb
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmCharacterCreation.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmDashboard.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmHub.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmLogin.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmRegister.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.Properties.Resources.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.csproj.GenerateResource.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.AssemblyInfoInputs.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.AssemblyInfo.cs
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.csproj.CoreCompileInputs.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\refint\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.pdb
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.genruntimeconfig.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.1)\Warlords\Warlords\obj\Debug\net10.0-windows\ref\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.exe
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.deps.json
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.runtimeconfig.json
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\bin\Debug\net10.0-windows\Warlords.pdb
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmCharacterCreation.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmDashboard.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmHub.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmLogin.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.frmRegister.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.Properties.Resources.resources
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.csproj.GenerateResource.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.AssemblyInfoInputs.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.AssemblyInfo.cs
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.csproj.CoreCompileInputs.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\refint\Warlords.dll
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.pdb
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\Warlords.genruntimeconfig.cache
+C:\Users\jose.lyndon\source\repos\Warlords (v0.0.2)\Warlords\Warlords\obj\Debug\net10.0-windows\ref\Warlords.dll

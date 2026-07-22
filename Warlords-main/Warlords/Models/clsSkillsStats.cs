@@ -26,7 +26,7 @@ namespace Warlords.Models
                     Name = "Iceball",
                     Description = "Has a chance to freeze the enemy.",
                     Type = clsEnumSkillType.Damage,
-                    Damage = 3,
+                    Damage = 1,
                     ManaCost = 4,
                     Effect = clsEnumSkillEffects.Freeze
                 }
@@ -44,7 +44,7 @@ namespace Warlords.Models
                     Type = clsEnumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Damage
+                    Effect = clsEnumSkillEffects.Stun
                 },
 
                 new clsSkills()
@@ -70,7 +70,7 @@ namespace Warlords.Models
                     Type = clsEnumSkillType.Buff,
                     Damage = 0,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.HighMorale
+                    Effect = clsEnumSkillEffects.Shield
                 },
 
                 new clsSkills()
@@ -95,7 +95,7 @@ namespace Warlords.Models
                     Name = "Poison Dagger",
                     Description = "Slashes the target with a poisoned blade.",
                     Type = clsEnumSkillType.Damage,
-                    Damage = 5,
+                    Damage = 3,
                     ManaCost = 7,
                     Effect = clsEnumSkillEffects.Poison
                 },

@@ -80,7 +80,7 @@ namespace Warlords.Models
                     Type = clsEnumSkillType.Damage,
                     Damage = 1,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.HighMorale
+                    Effect = clsEnumSkillEffects.Unarmed//HighMorale
                 }
             };
         }

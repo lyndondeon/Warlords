@@ -80,7 +80,7 @@ namespace Warlords.Models
                 15, // Base Attack
                 5, // Base Defense
                 20, // Base Mana
-                20, // Base Speed
+                200, // Base Speed
                 100, // Base HP
                 "Physical",
                 Properties.Resources.Assassin, 

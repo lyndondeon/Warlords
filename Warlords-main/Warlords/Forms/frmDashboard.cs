@@ -6,6 +6,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 using Warlords.Enum;
+using Warlords.Forms;
 using Warlords.Models;
 
 namespace Warlords
@@ -98,17 +99,29 @@ namespace Warlords
             int level;
 
             if (roll <= 30)
+            {
                 level = playerLevel;
+            }
             else if (roll <= 55)
+            {
                 level = playerLevel + RandomSign() * 1;
+            }
             else if (roll <= 75)
+            {
                 level = playerLevel + RandomSign() * 2;
+            }
             else if (roll <= 90)
+            {
                 level = playerLevel + RandomSign() * 3;
+            }
             else if (roll <= 97)
+            {
                 level = playerLevel + RandomSign() * 4;
+            }
             else
+            {
                 level = playerLevel + RandomSign() * 5;
+            }
 
             return Math.Max(1, level); // Hindi bababa sa Level 1
         }
@@ -168,18 +181,23 @@ namespace Warlords
             int roll = random.Next(1, 101);
 
             if (roll <= 60)
+            {
                 return clsEnumRarity.Common;
-
-            if (roll <= 85)
+            }
+            else if (roll <= 85)
+            {
                 return clsEnumRarity.Uncommon;
-
-            if (roll <= 95)
+            }
+            else if (roll <= 95)
+            {
                 return clsEnumRarity.Rare;
-
-            if (roll <= 99)
+            }
+            else if (roll <= 99)
+            {
                 return clsEnumRarity.Mythical;
-
-            return clsEnumRarity.Boss;
+            }
+            else
+                return clsEnumRarity.Boss;
         }
 
         private int GetRarityValue(clsEnumRarity rarity)
@@ -206,7 +224,7 @@ namespace Warlords
             }
         }
 
-        
+
 
 
 
@@ -308,16 +326,34 @@ namespace Warlords
 
         private void pbClose_MouseEnter(object sender, EventArgs e)
         {
-            pbClose.Size = new Size(30, 30);
+            pbClose.Size = new Size(33, 33);
             pbClose.Location = new Point(pbClose.Left - 1, pbClose.Top - 1);
         }
 
         private void pbClose_MouseLeave(object sender, EventArgs e)
         {
-            pbClose.Size = new Size(26, 26);
+            pbClose.Size = new Size(30, 30);
             pbClose.Location = new Point(pbClose.Left + 1, pbClose.Top + 1);
         }
 
+
+        private void pbInventory_Click(object sender, EventArgs e)
+        {
+            frmInventory inventory = new frmInventory(player);
+            inventory.ShowDialog();
+        }
+
+        private void pbInventory_MouseEnter(object sender, EventArgs e)
+        {
+            pbInventory.Size = new Size(43, 43);
+            pbInventory.Location = new Point(pbInventory.Left - 1, pbInventory.Top - 1);
+        }
+
+        private void pbInventory_MouseLeave(object sender, EventArgs e)
+        {
+            pbInventory.Size = new Size(40, 40);
+            pbInventory.Location = new Point(pbInventory.Left + 1, pbInventory.Top + 1);
+        }
 
         ///////////////////////// CHARACTER LEVEL FORMULA /////////////////////////
         private void playerLevel(clsCharacter character)
@@ -327,7 +363,7 @@ namespace Warlords
             player.playerMana = player.Character.Mana + (player.Level * player.Character.growthMana);
             player.playerSpeed = player.Character.Speed + (player.Level * player.Character.growthSpeed);
             player.playerHP = player.Character.HP + (player.Level * 5 * player.Character.growthHP);
-            player.playerDamageTyoe = character.DamageType;
+            player.playerDamageType = character.DamageType;
 
             player.playerCurrentHP = player.playerHP;
             player.playerCurrentMana = player.playerMana;
@@ -390,7 +426,6 @@ namespace Warlords
             rtbEventLogs.AppendText($"\n");
             rtbEventLogs.AppendText($"\nYou used {skill.Name}!");
             rtbEventLogs.AppendText($"\nDealing {damage} damage!");
-            rtbEventLogs.AppendText($"\n");
 
 
             ApplySkillEffect(skill, true);
@@ -412,7 +447,6 @@ namespace Warlords
             {
                 rtbEventLogs.AppendText($"\n");
                 rtbEventLogs.AppendText("\nYou are Frozen and cannot attack!");
-                rtbEventLogs.AppendText($"\n");
 
                 ApplyFreeze();
 
@@ -422,7 +456,6 @@ namespace Warlords
             {
                 rtbEventLogs.AppendText($"\n");
                 rtbEventLogs.AppendText("\nYou are Stunned and cannot attack!");
-                rtbEventLogs.AppendText($"\n");
 
                 ApplyStun();
 
@@ -445,10 +478,12 @@ namespace Warlords
                 showMonsterStats();
 
                 rtbEventLogs.AppendText($"\n");
-                rtbEventLogs.AppendText($"\nYou used {skill.Name}!");
                 rtbEventLogs.AppendText($"\n{currentMonster.Name} was defeated!");
-                rtbEventLogs.AppendText($"\nYou gained {exp} EXP!");
                 rtbEventLogs.AppendText($"\n");
+                rtbEventLogs.AppendText($"\nYou gained {exp} EXP!");
+
+                RollLoot();
+
 
                 UpdateBattleUI();
 
@@ -515,7 +550,7 @@ namespace Warlords
 
             clsSkills skill = currentMonster.Skills[random.Next(currentMonster.Skills.Count)];
 
-            
+
 
             float rawDamage = currentMonster.Attack * skill.Damage;
             float mitigation = player.playerDefense / (player.playerDefense + 100f);
@@ -1447,7 +1482,6 @@ namespace Warlords
         {
             lblmonsterName.Text = currentMonster.Name.ToString();
             lblmonsterRarity.Text = currentMonster.Rarity.ToString();
-            lblmonsterLoot.Text = currentMonster.Loot.ToString();
             lblmonsterLevel.Text = currentMonster.Level.ToString();
 
             lblmonsterAttack.Text = currentMonster.Attack.ToString();
@@ -1487,6 +1521,68 @@ namespace Warlords
             showPlayerStats();
         }
 
+        private void RollLoot()
+        {
+            int baseGold = random.Next(10, 26);
+
+            int finalGold = baseGold * GetGoldMultiplier(currentMonster.Rarity);
+
+            player.Gold += finalGold;
+
+            lblGold.Text = player.Gold.ToString("N0");
+
+            rtbEventLogs.AppendText($"\nObtained: {finalGold} Gold");
+
+
+
+            foreach (clsItem item in currentMonster.Loot)
+            {
+                int roll = random.Next(1, 101);
+
+                if (roll <= item.Chance)
+                {
+                    if (item.Name == "Gold")
+                    {
+                        player.Gold += item.Quantity;
+                        lblGold.Text = player.Gold.ToString("N0");
+
+                        rtbEventLogs.AppendText($"\nObtained: {item.Quantity} Gold");
+                    }
+                    else
+                    {
+                        player.AddItem(item.Name, item.Icon,item.Quantity);
+
+                        rtbEventLogs.AppendText($"\nObtained: {item.Name} x{item.Quantity}");
+                    }
+                }
+            }
+
+        }
+
+        private int GetGoldMultiplier(clsEnumRarity rarity)
+        {
+            switch (rarity)
+            {
+                case clsEnumRarity.Common:
+                    return 1;
+
+                case clsEnumRarity.Uncommon:
+                    return 1;
+
+                case clsEnumRarity.Rare:
+                    return 2;
+
+                case clsEnumRarity.Mythical:
+                    return 3;
+
+                case clsEnumRarity.Boss:
+                    return 5;
+
+                default:
+                    return 1;
+            }
+        }
+
         /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
@@ -1500,6 +1596,11 @@ namespace Warlords
         }
 
         private void label20_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label99_Click(object sender, EventArgs e)
         {
 
         }

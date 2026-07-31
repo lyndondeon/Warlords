@@ -18,7 +18,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Magic",
                 Properties.Resources.Wizard,
-                clsSkillsStats.CreateWizardSkills(),
+                clsCharacterSkillsStats.CreateWizardSkills(),
 
                 3, // Growth Attack
                 3, // Growth Defense
@@ -40,7 +40,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Physical",
                 Properties.Resources.Warrior,
-                clsSkillsStats.CreateWarriorSkills(),
+                clsCharacterSkillsStats.CreateWarriorSkills(),
 
                 3, // Growth Attack
                 2, // Growth Defense
@@ -62,7 +62,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Magic",
                 Properties.Resources.Paladin,
-                clsSkillsStats.CreatePaladinSkills(),
+                clsCharacterSkillsStats.CreatePaladinSkills(),
 
                 3, // Growth Attack
                 2, // Growth Defense
@@ -84,7 +84,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Physical",
                 Properties.Resources.Assassin, 
-                clsSkillsStats.CreateAssassinSkills(),
+                clsCharacterSkillsStats.CreateAssassinSkills(),
 
                 3, // Growth Attack
                 2, // Growth Defense
@@ -106,7 +106,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Magic",
                 Properties.Resources.Priest,
-                clsSkillsStats.CreatePriestSkills(),
+                clsCharacterSkillsStats.CreatePriestSkills(),
 
                 3, // Growth Attack
                 2, // Growth Defense
@@ -128,7 +128,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Physical",
                 Properties.Resources.Archer,
-                clsSkillsStats.CreateArcherSkills(),
+                clsCharacterSkillsStats.CreateArcherSkills(),
 
                 3, // Growth Attack
                 2, // Growth Defense

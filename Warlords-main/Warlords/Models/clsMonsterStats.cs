@@ -32,7 +32,7 @@ namespace Warlords.Models
                 100, // Base HP
                 "Magic",
                 2, // Exp
-                "Slime Eye, Slime, Gold",
+                clsMonsterDropsStats.CreateSlimeDrops(),
                 clsMonsterSkillsStats.CreateSlimeSkills(),
 
                 2, // Growth Attack
@@ -55,7 +55,7 @@ namespace Warlords.Models
                 100,
                 "Physical",
                 1,
-                "Cloth, Stone, Gold",
+                clsMonsterDropsStats.CreateZombieDrops(),
                 clsMonsterSkillsStats.CreateZombieSkills(),
 
                 2, // Growth Attack
@@ -77,7 +77,7 @@ namespace Warlords.Models
                 100,
                 "Physical",
                 1,
-                "Wolf Fur, Fang Tooth, Gold",
+                clsMonsterDropsStats.CreateWolfDrops(),
                 clsMonsterSkillsStats.CreateWolfSkills(),
 
                 2, // Growth Attack
@@ -99,7 +99,7 @@ namespace Warlords.Models
                 100,
                 "Physical",
                 1,
-                "Gold, Wood, Common Bow",
+                clsMonsterDropsStats.CreateBanditDrops(),
                 clsMonsterSkillsStats.CreateBanditSkills(),
 
                 2, // Growth Attack

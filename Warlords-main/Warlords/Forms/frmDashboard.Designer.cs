@@ -31,8 +31,9 @@
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmDashboard));
             panel1 = new Panel();
+            lblplayerExp = new Label();
             lblGold = new Label();
-            label12 = new Label();
+            label99 = new Label();
             label4 = new Label();
             lblTitle = new Label();
             label1 = new Label();
@@ -78,15 +79,13 @@
             label26 = new Label();
             pbarMonster = new ProgressBar();
             label11 = new Label();
-            lblmonsterLoot = new Label();
             lblmonsterRarity = new Label();
             lblmonsterName = new Label();
-            label9 = new Label();
             label7 = new Label();
             label2 = new Label();
             pbEnemy = new PictureBox();
             tmrMonsterAttack = new System.Windows.Forms.Timer(components);
-            lblplayerExp = new Label();
+            pbInventory = new PictureBox();
             panel1.SuspendLayout();
             panel5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pbCharacter).BeginInit();
@@ -96,6 +95,7 @@
             pnlmonsterInfo.SuspendLayout();
             panel7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pbEnemy).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pbInventory).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -103,7 +103,7 @@
             panel1.BorderStyle = BorderStyle.FixedSingle;
             panel1.Controls.Add(lblplayerExp);
             panel1.Controls.Add(lblGold);
-            panel1.Controls.Add(label12);
+            panel1.Controls.Add(label99);
             panel1.Controls.Add(label4);
             panel1.Controls.Add(lblTitle);
             panel1.Controls.Add(label1);
@@ -116,23 +116,33 @@
             panel1.Size = new Size(348, 164);
             panel1.TabIndex = 0;
             // 
+            // lblplayerExp
+            // 
+            lblplayerExp.AutoSize = true;
+            lblplayerExp.Location = new Point(144, 86);
+            lblplayerExp.Name = "lblplayerExp";
+            lblplayerExp.Size = new Size(38, 14);
+            lblplayerExp.TabIndex = 21;
+            lblplayerExp.Text = "label5";
+            // 
             // lblGold
             // 
             lblGold.AutoSize = true;
-            lblGold.Location = new Point(169, 112);
+            lblGold.Location = new Point(216, 112);
             lblGold.Name = "lblGold";
-            lblGold.Size = new Size(35, 14);
+            lblGold.Size = new Size(31, 14);
             lblGold.TabIndex = 20;
-            lblGold.Text = "Title:";
+            lblGold.Text = "Gold";
             // 
-            // label12
+            // label99
             // 
-            label12.AutoSize = true;
-            label12.Location = new Point(210, 112);
-            label12.Name = "label12";
-            label12.Size = new Size(78, 14);
-            label12.TabIndex = 19;
-            label12.Text = "999,999,999";
+            label99.AutoSize = true;
+            label99.Location = new Point(176, 112);
+            label99.Name = "label99";
+            label99.Size = new Size(35, 14);
+            label99.TabIndex = 19;
+            label99.Text = "Gold:";
+            label99.Click += label99_Click;
             // 
             // label4
             // 
@@ -335,9 +345,9 @@
             // pbClose
             // 
             pbClose.Image = (Image)resources.GetObject("pbClose.Image");
-            pbClose.Location = new Point(366, 2);
+            pbClose.Location = new Point(366, 1);
             pbClose.Name = "pbClose";
-            pbClose.Size = new Size(30, 28);
+            pbClose.Size = new Size(30, 30);
             pbClose.SizeMode = PictureBoxSizeMode.StretchImage;
             pbClose.TabIndex = 1;
             pbClose.TabStop = false;
@@ -441,10 +451,8 @@
             pnlmonsterInfo.Controls.Add(label27);
             pnlmonsterInfo.Controls.Add(panel7);
             pnlmonsterInfo.Controls.Add(label11);
-            pnlmonsterInfo.Controls.Add(lblmonsterLoot);
             pnlmonsterInfo.Controls.Add(lblmonsterRarity);
             pnlmonsterInfo.Controls.Add(lblmonsterName);
-            pnlmonsterInfo.Controls.Add(label9);
             pnlmonsterInfo.Controls.Add(label7);
             pnlmonsterInfo.Controls.Add(label2);
             pnlmonsterInfo.Controls.Add(pbEnemy);
@@ -484,9 +492,9 @@
             panel7.Controls.Add(label25);
             panel7.Controls.Add(label26);
             panel7.Controls.Add(pbarMonster);
-            panel7.Location = new Point(76, 62);
+            panel7.Location = new Point(76, 52);
             panel7.Name = "panel7";
-            panel7.Size = new Size(288, 84);
+            panel7.Size = new Size(288, 94);
             panel7.TabIndex = 11;
             // 
             // label10
@@ -579,19 +587,10 @@
             label11.TabIndex = 13;
             label11.Text = "Monster Information:";
             // 
-            // lblmonsterLoot
-            // 
-            lblmonsterLoot.AutoSize = true;
-            lblmonsterLoot.Location = new Point(124, 45);
-            lblmonsterLoot.Name = "lblmonsterLoot";
-            lblmonsterLoot.Size = new Size(78, 14);
-            lblmonsterLoot.TabIndex = 8;
-            lblmonsterLoot.Text = "Possible Loot";
-            // 
             // lblmonsterRarity
             // 
             lblmonsterRarity.AutoSize = true;
-            lblmonsterRarity.Location = new Point(295, 26);
+            lblmonsterRarity.Location = new Point(295, 30);
             lblmonsterRarity.Name = "lblmonsterRarity";
             lblmonsterRarity.Size = new Size(69, 14);
             lblmonsterRarity.TabIndex = 7;
@@ -600,25 +599,16 @@
             // lblmonsterName
             // 
             lblmonsterName.AutoSize = true;
-            lblmonsterName.Location = new Point(124, 26);
+            lblmonsterName.Location = new Point(124, 30);
             lblmonsterName.Name = "lblmonsterName";
             lblmonsterName.Size = new Size(86, 14);
             lblmonsterName.TabIndex = 5;
             lblmonsterName.Text = "Monster Name";
             // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Location = new Point(76, 45);
-            label9.Name = "label9";
-            label9.Size = new Size(36, 14);
-            label9.TabIndex = 4;
-            label9.Text = "Loot:";
-            // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(247, 26);
+            label7.Location = new Point(247, 30);
             label7.Name = "label7";
             label7.Size = new Size(41, 14);
             label7.TabIndex = 2;
@@ -627,7 +617,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(76, 26);
+            label2.Location = new Point(76, 30);
             label2.Name = "label2";
             label2.Size = new Size(42, 14);
             label2.TabIndex = 1;
@@ -648,14 +638,18 @@
             tmrMonsterAttack.Interval = 1000;
             tmrMonsterAttack.Tick += tmrMonsterAttack_Tick;
             // 
-            // lblplayerExp
+            // pbInventory
             // 
-            lblplayerExp.AutoSize = true;
-            lblplayerExp.Location = new Point(144, 86);
-            lblplayerExp.Name = "lblplayerExp";
-            lblplayerExp.Size = new Size(38, 14);
-            lblplayerExp.TabIndex = 21;
-            lblplayerExp.Text = "label5";
+            pbInventory.Image = Properties.Resources.Inventory;
+            pbInventory.Location = new Point(345, 507);
+            pbInventory.Name = "pbInventory";
+            pbInventory.Size = new Size(40, 40);
+            pbInventory.SizeMode = PictureBoxSizeMode.StretchImage;
+            pbInventory.TabIndex = 14;
+            pbInventory.TabStop = false;
+            pbInventory.Click += pbInventory_Click;
+            pbInventory.MouseEnter += pbInventory_MouseEnter;
+            pbInventory.MouseLeave += pbInventory_MouseLeave;
             // 
             // frmDashboard
             // 
@@ -663,6 +657,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Control;
             ClientSize = new Size(397, 619);
+            Controls.Add(pbInventory);
             Controls.Add(btnExplore);
             Controls.Add(panel4);
             Controls.Add(btnOp4);
@@ -693,6 +688,7 @@
             panel7.ResumeLayout(false);
             panel7.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pbEnemy).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pbInventory).EndInit();
             ResumeLayout(false);
         }
 
@@ -714,11 +710,9 @@
         private ListBox lbActionLogs;
         private Panel pnlmonsterInfo;
         private Panel panel5;
-        private Label label9;
         private Label label7;
         private Label label2;
         private PictureBox pbEnemy;
-        private Label lblmonsterLoot;
         private Label lblmonsterRarity;
         private Label lblmonsterName;
         private Panel panel6;
@@ -753,9 +747,10 @@
         private Label label1;
         private Label lblplayerLevel;
         private Label lblGold;
-        private Label label12;
+        private Label label99;
         private Label label4;
         private Label lblTitle;
         private Label lblplayerExp;
+        private PictureBox pbInventory;
     }
 }

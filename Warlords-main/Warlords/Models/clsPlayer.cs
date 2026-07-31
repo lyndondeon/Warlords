@@ -21,9 +21,9 @@ namespace Warlords.Models
             }
         }
 
+        public List<clsItemInventory> Inventory { get; set; } = new();
 
-
-        public int Gold { get; set; } = 100;
+        public int Gold { get; set; } = 0;
         public string Location { get; set; } = "Village";
 
 
@@ -33,7 +33,7 @@ namespace Warlords.Models
         public float playerSpeed { get; set; }
         public int playerHP { get; set; }
 
-        public string playerDamageTyoe { get; set; }
+        public string playerDamageType { get; set; }
 
 
         public int playerCurrentMana { get; set; }
@@ -91,8 +91,6 @@ namespace Warlords.Models
         public int HighMoraleTurns { get; set; }
 
         public float OriginalAttack { get; set; }
-        /*public float OriginalDefense { get; set; }
-        public float OriginalSpeed { get; set; }*/
 
         public int OriginalHP { get; set; }
 
@@ -106,7 +104,21 @@ namespace Warlords.Models
             playerMana = Character.Mana;
             playerSpeed = Character.Speed;
             playerHP = Character.HP;
-            playerDamageTyoe = Character.DamageType;
+            playerDamageType = Character.DamageType;
+        }
+
+        public void AddItem(string itemName, Image icon, int amount = 1)
+        {
+            clsItemInventory item = Inventory.Find(x => x.Name == itemName);
+
+            if (item != null)
+            {
+                item.Quantity += amount;
+            }
+            else
+            {
+                Inventory.Add(new clsItemInventory(itemName, icon, amount));
+            }
         }
     }
 

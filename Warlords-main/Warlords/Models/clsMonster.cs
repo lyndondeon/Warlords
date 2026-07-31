@@ -40,7 +40,7 @@ namespace Warlords.Models
 
         ///////////// OTHERS //////////////
         public int Experience { get; set; }
-        public string Loot { get; set; }
+        public List<clsItem> Loot { get; set; }
         ////////////////////////////////////
 
         ///////////////////// DEBUFF /////////////////////
@@ -115,7 +115,7 @@ namespace Warlords.Models
             int hp,
             string damageType,
             int exp,
-            string loot,
+            List<clsItem> loot,
             List<clsSkills> skills,
 
 

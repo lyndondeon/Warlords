@@ -17,7 +17,7 @@ namespace Warlords.Models
                 5, // Base Speed
                 100, // Base HP
                 "Magic",
-                Properties.Resources.Wizard,
+                clsGameImages.Characters.Wizard,
                 clsCharacterSkillsStats.CreateWizardSkills(),
 
                 3, // Growth Attack
@@ -39,7 +39,7 @@ namespace Warlords.Models
                 3, // Base Speed
                 100, // Base HP
                 "Physical",
-                Properties.Resources.Warrior,
+                clsGameImages.Characters.Warrior,
                 clsCharacterSkillsStats.CreateWarriorSkills(),
 
                 3, // Growth Attack
@@ -61,7 +61,7 @@ namespace Warlords.Models
                 3, // Base Speed
                 100, // Base HP
                 "Magic",
-                Properties.Resources.Paladin,
+                clsGameImages.Characters.Paladin,
                 clsCharacterSkillsStats.CreatePaladinSkills(),
 
                 3, // Growth Attack
@@ -83,7 +83,7 @@ namespace Warlords.Models
                 200, // Base Speed
                 100, // Base HP
                 "Physical",
-                Properties.Resources.Assassin, 
+                clsGameImages.Characters.Assassin,
                 clsCharacterSkillsStats.CreateAssassinSkills(),
 
                 3, // Growth Attack
@@ -105,7 +105,7 @@ namespace Warlords.Models
                 5, // Base Speed
                 100, // Base HP
                 "Magic",
-                Properties.Resources.Priest,
+                clsGameImages.Characters.Priest,
                 clsCharacterSkillsStats.CreatePriestSkills(),
 
                 3, // Growth Attack
@@ -127,7 +127,7 @@ namespace Warlords.Models
                 15,// Base Speed
                 100, // Base HP
                 "Physical",
-                Properties.Resources.Archer,
+                clsGameImages.Characters.Archer,
                 clsCharacterSkillsStats.CreateArcherSkills(),
 
                 3, // Growth Attack

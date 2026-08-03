@@ -12,8 +12,11 @@ namespace Warlords.Models
 
         public string Definition { get; set; }
 
-        public clsEnumRarity Rarity { get; set; }
+        public enumRarity Rarity { get; set; }
         public int Level { get; set; }
+
+        public Image Portrait { get; set; }
+
         ////////////////////////////////////
 
         ////////////// COMBAT //////////////
@@ -107,8 +110,10 @@ namespace Warlords.Models
         public clsMonster(
             string name,
             string definition,
-            clsEnumRarity rarity,
+            enumRarity rarity,
             int level,
+            Image portrait,
+
             float attack,
             float defense,
             float speed,
@@ -128,6 +133,7 @@ namespace Warlords.Models
             Definition = definition;
             Rarity = rarity;
             Level = level;
+            Portrait = portrait;
             Attack = attack;
             Defense = defense;
             Speed = speed;

@@ -85,3 +85,14 @@ C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\obj\Debug\net10.0-windo
 C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\obj\Debug\net10.0-windows\Warlords.Forms.frmPracticeArena.resources
 C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\obj\Debug\net10.0-windows\Warlords.Forms.frmInventory.resources
 C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\obj\Debug\net10.0-windows\Warlords.Forms.ucInventorySlot.resources
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Characters\Archer.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Characters\Assassin.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Characters\Paladin.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Characters\Priest.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Characters\Warrior.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Characters\Wizard.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Misc\Inventory.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Monsters\Slime.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Monsters\Zombie.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Monsters\Bandit.png
+C:\Users\jose.lyndon\source\repos\Warlords-main\Warlords\bin\Debug\net10.0-windows\Resources\Monsters\Wolf.png

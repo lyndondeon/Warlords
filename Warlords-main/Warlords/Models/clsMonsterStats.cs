@@ -24,8 +24,9 @@ namespace Warlords.Models
             return new clsMonster(
                 "Slime",
                 "A weak gelatinous creature that lurks in the wild.",
-                clsEnumRarity.Common,
+                enumRarity.Common,
                 1, // Level
+                clsGameImages.Monsters.Slime,
                 2, // Base Attack
                 2, // Base Defense
                 3, // Base Speed
@@ -47,8 +48,9 @@ namespace Warlords.Models
             return new clsMonster(
                 "Zombie",
                 "A mindless corpse that wanders in search of prey.",
-                clsEnumRarity.Common,
+                enumRarity.Common,
                 1,
+                clsGameImages.Monsters.Zombie,
                 3,
                 5,
                 3,
@@ -69,8 +71,9 @@ namespace Warlords.Models
             return new clsMonster(
                 "Wolf",
                 "A wild beast that attacks with speed and sharp fangs.",
-                clsEnumRarity.Common,
+                enumRarity.Common,
                 1,
+                clsGameImages.Monsters.Wolf,
                 4,
                 3,
                 6,
@@ -91,8 +94,9 @@ namespace Warlords.Models
             return new clsMonster(
                 "Bandit",
                 "Outlaws who ambush travelers for gold and supplies.",
-                clsEnumRarity.Common,
+                enumRarity.Common,
                 1,
+                clsGameImages.Monsters.Bandit,
                 6,
                 4,
                 5,

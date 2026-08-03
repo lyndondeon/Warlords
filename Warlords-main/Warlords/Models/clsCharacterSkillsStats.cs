@@ -15,20 +15,20 @@ namespace Warlords.Models
                 {
                     Name = "Fireball",
                     Description = "Launches a blazing fireball.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Burn
+                    Effect = enumSkillEffects.Burn
                 },
 
                 new clsSkills()
                 {
                     Name = "Iceball",
                     Description = "Has a chance to freeze the enemy.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 1,
                     ManaCost = 4,
-                    Effect = clsEnumSkillEffects.Freeze
+                    Effect = enumSkillEffects.Freeze
                 }
             };
         }
@@ -41,20 +41,20 @@ namespace Warlords.Models
                 {
                     Name = "Heavy Strike",
                     Description = "Jump and strike enemy.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Stun
+                    Effect = enumSkillEffects.Stun
                 },
 
                 new clsSkills()
                 {
                     Name = "Battle Cry",
                     Description = "Lets out a fierce roar to inspire fighting spirit.",
-                    Type = clsEnumSkillType.Buff,
+                    Type = enumSkillType.Buff,
                     Damage = 0,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.HighMorale
+                    Effect = enumSkillEffects.HighMorale
                 }
             };
         }
@@ -67,20 +67,20 @@ namespace Warlords.Models
                 {
                     Name = "Divine Shield",
                     Description = "Surrounds the body with an invincible holy barrier",
-                    Type = clsEnumSkillType.Buff,
+                    Type = enumSkillType.Buff,
                     Damage = 0,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Shield
+                    Effect = enumSkillEffects.Shield
                 },
 
                 new clsSkills()
                 {
                     Name = "Smite",
                     Description = "Strikes the enemy with holy justice.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 4,
                     ManaCost = 4,
-                    Effect = clsEnumSkillEffects.Damage
+                    Effect = enumSkillEffects.Damage
                 }
             };
         }
@@ -94,20 +94,20 @@ namespace Warlords.Models
                 {
                     Name = "Poison Dagger",
                     Description = "Slashes the target with a poisoned blade.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 3,
                     ManaCost = 7,
-                    Effect = clsEnumSkillEffects.Poison
+                    Effect = enumSkillEffects.Poison
                 },
 
                 new clsSkills()
                 {
                     Name = "Smoke Bomb",
                     Description = "Throws a smoke bomb to confuse opponents.",
-                    Type = clsEnumSkillType.Debuff,
+                    Type = enumSkillType.Debuff,
                     Damage = 0,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Unarmed
+                    Effect = enumSkillEffects.Unarmed
                 }
             };
         }
@@ -120,20 +120,20 @@ namespace Warlords.Models
                 {
                     Name = "Heal",
                     Description = "Restores a wounds with holy magic.",
-                    Type = clsEnumSkillType.Heal,
+                    Type = enumSkillType.Heal,
                     Damage = 0,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Heal
+                    Effect = enumSkillEffects.Heal
                 },
 
                 new clsSkills()
                 {
                     Name = "Holy Light",
                     Description = "Cast everlasting light",
-                    Type = clsEnumSkillType.Heal,
+                    Type = enumSkillType.Heal,
                     Damage = 6,
                     ManaCost = 4,
-                    Effect = clsEnumSkillEffects.Damage
+                    Effect = enumSkillEffects.Damage
                 }
             };
         }
@@ -146,20 +146,20 @@ namespace Warlords.Models
                 {
                     Name = "Quick Shot",
                     Description = "Fires a swift arrow at the target.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 5,
-                    Effect = clsEnumSkillEffects.Damage
+                    Effect = enumSkillEffects.Damage
                 },
 
                 new clsSkills()
                 {
                     Name = "Eagle Eye",
                     Description = "Focuses intensely to improve precision.t",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 6,
                     ManaCost =6,
-                    Effect = clsEnumSkillEffects.Bleed
+                    Effect = enumSkillEffects.Bleed
                 }
             };
         }

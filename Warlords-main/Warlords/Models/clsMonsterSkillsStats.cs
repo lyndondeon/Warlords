@@ -15,20 +15,20 @@ namespace Warlords.Models
                 {
                     Name = "Slime Splash",
                     Description = "Throws sticky slime.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 3,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Slow
+                    Effect = enumSkillEffects.Slow
                 },
 
                 new clsSkills()
                 {
                     Name = "Body Slam",
                     Description = "Crushes the enemy with its body.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Damage
+                    Effect = enumSkillEffects.Damage
                 }
             };
         }
@@ -41,20 +41,20 @@ namespace Warlords.Models
                 {
                     Name = "Rotting Bite",
                     Description = "Bites the target with decaying jaws.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Slow
+                    Effect = enumSkillEffects.Slow
                 },
 
                 new clsSkills()
                 {
                     Name = "Infectious Claw",
                     Description = "Tears at the enemy with diseased claws.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Poison
+                    Effect = enumSkillEffects.Poison
                 }
             };
         }
@@ -67,20 +67,20 @@ namespace Warlords.Models
                 {
                     Name = "Savage Bite",
                     Description = "Lunges forward with powerful fangs.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Slow
+                    Effect = enumSkillEffects.Slow
                 },
 
                 new clsSkills()
                 {
                     Name = "Howl",
                     Description = "Lets out a chilling howl that boosts its fighting spirit.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 1,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Unarmed//HighMorale
+                    Effect = enumSkillEffects.Unarmed//HighMorale
                 }
             };
         }
@@ -93,20 +93,20 @@ namespace Warlords.Models
                 {
                     Name = "Quick Slash",
                     Description = "Strikes swiftly with a sharp blade.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 5,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Slow
+                    Effect = enumSkillEffects.Slow
                 },
 
                 new clsSkills()
                 {
                     Name = "Throwing Knife",
                     Description = "Hurls a hidden dagger from a distance.",
-                    Type = clsEnumSkillType.Damage,
+                    Type = enumSkillType.Damage,
                     Damage = 3,
                     ManaCost = 0,
-                    Effect = clsEnumSkillEffects.Bleed
+                    Effect = enumSkillEffects.Bleed
                 }
             };
         }

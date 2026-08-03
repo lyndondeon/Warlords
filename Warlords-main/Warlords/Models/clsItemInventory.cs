@@ -13,7 +13,7 @@ namespace Warlords.Models
 
         public int Quantity { get; set; }
 
-        public clsEnumRarity Rarity { get; set; }
+        public enumRarity Rarity { get; set; }
 
         public clsItemInventory(string name, Image icon, int quantity)
         {

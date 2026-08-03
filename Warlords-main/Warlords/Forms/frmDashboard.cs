@@ -141,27 +141,27 @@ namespace Warlords
 
             switch (monster.Rarity)
             {
-                case clsEnumRarity.Common:
+                case enumRarity.Common:
                     rtbEventLogs.SelectionColor = Color.Black;
                     rtbEventLogs.SelectionFont = new Font(rtbEventLogs.Font, FontStyle.Bold);
                     break;
 
-                case clsEnumRarity.Uncommon:
+                case enumRarity.Uncommon:
                     rtbEventLogs.SelectionColor = Color.LimeGreen;
                     rtbEventLogs.SelectionFont = new Font(rtbEventLogs.Font, FontStyle.Bold);
                     break;
 
-                case clsEnumRarity.Rare:
+                case enumRarity.Rare:
                     rtbEventLogs.SelectionColor = Color.MediumOrchid;
                     rtbEventLogs.SelectionFont = new Font(rtbEventLogs.Font, FontStyle.Bold);
                     break;
 
-                case clsEnumRarity.Mythical:
+                case enumRarity.Mythical:
                     rtbEventLogs.SelectionColor = Color.Orange;
                     rtbEventLogs.SelectionFont = new Font(rtbEventLogs.Font, FontStyle.Bold);
                     break;
 
-                case clsEnumRarity.Boss:
+                case enumRarity.Boss:
                     rtbEventLogs.SelectionColor = Color.Red;
                     rtbEventLogs.SelectionFont = new Font(rtbEventLogs.Font, FontStyle.Bold);
                     break;
@@ -176,47 +176,47 @@ namespace Warlords
             rtbEventLogs.AppendText(" appeared!\n");
         }
 
-        private clsEnumRarity GenerateMonsterRarity()
+        private enumRarity GenerateMonsterRarity()
         {
             int roll = random.Next(1, 101);
 
             if (roll <= 60)
             {
-                return clsEnumRarity.Common;
+                return enumRarity.Common;
             }
             else if (roll <= 85)
             {
-                return clsEnumRarity.Uncommon;
+                return enumRarity.Uncommon;
             }
             else if (roll <= 95)
             {
-                return clsEnumRarity.Rare;
+                return enumRarity.Rare;
             }
             else if (roll <= 99)
             {
-                return clsEnumRarity.Mythical;
+                return enumRarity.Mythical;
             }
             else
-                return clsEnumRarity.Boss;
+                return enumRarity.Boss;
         }
 
-        private int GetRarityValue(clsEnumRarity rarity)
+        private int GetRarityValue(enumRarity rarity)
         {
             switch (rarity)
             {
-                case clsEnumRarity.Common:
+                case enumRarity.Common:
                     return 1;
 
-                case clsEnumRarity.Uncommon:
+                case enumRarity.Uncommon:
                     return 2;
 
-                case clsEnumRarity.Rare:
+                case enumRarity.Rare:
                     return 3;
 
-                case clsEnumRarity.Mythical:
+                case enumRarity.Mythical:
                     return 4;
 
-                case clsEnumRarity.Boss:
+                case enumRarity.Boss:
                     return 5;
 
                 default:
@@ -430,7 +430,7 @@ namespace Warlords
 
             ApplySkillEffect(skill, true);
 
-            if (skill.Effect == clsEnumSkillEffects.Heal)
+            if (skill.Effect == enumSkillEffects.Heal)
             {
                 btnOp1.Enabled = false;
                 btnOp2.Enabled = false;
@@ -601,7 +601,7 @@ namespace Warlords
 
             ApplySkillEffect(skill, false);
 
-            if (skill.Effect == clsEnumSkillEffects.Heal)
+            if (skill.Effect == enumSkillEffects.Heal)
             {
                 return;
             }
@@ -649,7 +649,7 @@ namespace Warlords
         {
             switch (skill.Effect)
             {
-                case clsEnumSkillEffects.Freeze:
+                case enumSkillEffects.Freeze:
                     if (random.Next(100) < 50)
                     {
                         if (isPlayerCaster)
@@ -671,7 +671,7 @@ namespace Warlords
 
                     break;
 
-                case clsEnumSkillEffects.Burn:
+                case enumSkillEffects.Burn:
                     if (isPlayerCaster)
                     {
                         currentMonster.IsBurning = true;
@@ -684,7 +684,7 @@ namespace Warlords
                     }
                     break;
 
-                case clsEnumSkillEffects.Slow:
+                case enumSkillEffects.Slow:
                     if (isPlayerCaster)
                     {
                         if (!currentMonster.IsSlowed)
@@ -715,7 +715,7 @@ namespace Warlords
                     break;
 
 
-                case clsEnumSkillEffects.Stun:
+                case enumSkillEffects.Stun:
                     if (random.Next(100) < 50)
                     {
                         if (isPlayerCaster)
@@ -735,7 +735,7 @@ namespace Warlords
                     }
                     break;
 
-                case clsEnumSkillEffects.Poison:
+                case enumSkillEffects.Poison:
                     if (isPlayerCaster)
                     {
                         currentMonster.IsPoisoned = true;
@@ -755,7 +755,7 @@ namespace Warlords
 
                     break;
 
-                case clsEnumSkillEffects.Bleed:
+                case enumSkillEffects.Bleed:
                     if (isPlayerCaster)
                     {
                         currentMonster.IsBleeding = true;
@@ -772,7 +772,7 @@ namespace Warlords
                     }
                     break;
 
-                case clsEnumSkillEffects.Unarmed:
+                case enumSkillEffects.Unarmed:
                     if (isPlayerCaster)
                     {
                         if (!currentMonster.IsUnarmed)
@@ -801,7 +801,7 @@ namespace Warlords
                     }
                     break;
 
-                case clsEnumSkillEffects.Shield:
+                case enumSkillEffects.Shield:
 
                     if (isPlayerCaster)
                     {
@@ -820,7 +820,7 @@ namespace Warlords
 
                     break;
 
-                case clsEnumSkillEffects.IncreaseArmor:
+                case enumSkillEffects.IncreaseArmor:
                     if (isPlayerCaster)
                     {
                         float defenseBonus = player.playerDefense * 0.10f;
@@ -855,7 +855,7 @@ namespace Warlords
                     }
                     break;
 
-                case clsEnumSkillEffects.IncreaseSpeed:
+                case enumSkillEffects.IncreaseSpeed:
                     if (isPlayerCaster)
                     {
                         if (!player.IsSpeedBoosted)
@@ -885,7 +885,7 @@ namespace Warlords
 
                     break;
 
-                case clsEnumSkillEffects.HighMorale:
+                case enumSkillEffects.HighMorale:
                     if (isPlayerCaster)
                     {
                         if (!player.HasHighMorale)
@@ -935,7 +935,7 @@ namespace Warlords
 
                     break;
 
-                case clsEnumSkillEffects.Heal:
+                case enumSkillEffects.Heal:
                     if (isPlayerCaster)
                     {
                         int heal = (int)player.playerAttack;
@@ -1392,23 +1392,23 @@ namespace Warlords
         }
 
 
-        private float GetRarityMultiplier(clsEnumRarity rarity)
+        private float GetRarityMultiplier(enumRarity rarity)
         {
             switch (rarity)
             {
-                case clsEnumRarity.Common:
+                case enumRarity.Common:
                     return 2f;
 
-                case clsEnumRarity.Uncommon:
+                case enumRarity.Uncommon:
                     return 4f;
 
-                case clsEnumRarity.Rare:
+                case enumRarity.Rare:
                     return 6f;
 
-                case clsEnumRarity.Mythical:
+                case enumRarity.Mythical:
                     return 8f;
 
-                case clsEnumRarity.Boss:
+                case enumRarity.Boss:
                     return 10f;
 
                 default:
@@ -1483,6 +1483,7 @@ namespace Warlords
             lblmonsterName.Text = currentMonster.Name.ToString();
             lblmonsterRarity.Text = currentMonster.Rarity.ToString();
             lblmonsterLevel.Text = currentMonster.Level.ToString();
+            pbEnemy.Image = currentMonster.Portrait;
 
             lblmonsterAttack.Text = currentMonster.Attack.ToString();
             lblmonsterDefense.Text = currentMonster.Defense.ToString();
@@ -1534,48 +1535,64 @@ namespace Warlords
             rtbEventLogs.AppendText($"\nObtained: {finalGold} Gold");
 
 
+            int[] dropChance =
+            {
+                60, // Main
+                30, // Second
+                4,  // Third
+                1   // Card
+            };
 
             foreach (clsItem item in currentMonster.Loot)
             {
-                int roll = random.Next(1, 101);
-
-                if (roll <= item.Chance)
+                if (random.Next(100) < GetDropChance(item.DropType))
                 {
-                    if (item.Name == "Gold")
-                    {
-                        player.Gold += item.Quantity;
-                        lblGold.Text = player.Gold.ToString("N0");
+                    player.AddItem(item.Name, item.Icon, item.Quantity);
 
-                        rtbEventLogs.AppendText($"\nObtained: {item.Quantity} Gold");
-                    }
-                    else
-                    {
-                        player.AddItem(item.Name, item.Icon,item.Quantity);
-
-                        rtbEventLogs.AppendText($"\nObtained: {item.Name} x{item.Quantity}");
-                    }
+                    rtbEventLogs.AppendText($"\nObtained: {item.Name} x{item.Quantity}");
                 }
             }
 
         }
 
-        private int GetGoldMultiplier(clsEnumRarity rarity)
+        private int GetDropChance(enumMonsterDropType type)
+        {
+            switch (type)
+            {
+                case enumMonsterDropType.Main:
+                    return 60;
+
+                case enumMonsterDropType.Secondary:
+                    return 30;
+
+                case enumMonsterDropType.Tertiary:
+                    return 4;
+
+                case enumMonsterDropType.Card:
+                    return 1;
+
+                default:
+                    return 0;
+            }
+        }
+
+        private int GetGoldMultiplier(enumRarity rarity)
         {
             switch (rarity)
             {
-                case clsEnumRarity.Common:
+                case enumRarity.Common:
                     return 1;
 
-                case clsEnumRarity.Uncommon:
+                case enumRarity.Uncommon:
                     return 1;
 
-                case clsEnumRarity.Rare:
+                case enumRarity.Rare:
                     return 2;
 
-                case clsEnumRarity.Mythical:
+                case enumRarity.Mythical:
                     return 3;
 
-                case clsEnumRarity.Boss:
+                case enumRarity.Boss:
                     return 5;
 
                 default:

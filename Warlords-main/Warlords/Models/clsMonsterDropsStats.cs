@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using Warlords.Enum;
 
 namespace Warlords.Models
 {
@@ -10,9 +11,10 @@ namespace Warlords.Models
         {
             return new List<clsItem>()
             {
-                new clsItem("Slime Eye", 35, 1, Properties.Resources.Inventory),
-                new clsItem("Slime Gel", 65, 1, Properties.Resources.Inventory),
-                new clsItem("Slime Heart", 5, 1, Properties.Resources.Inventory)
+                new clsItem("Slime Eye", enumMonsterDropType.Main, 1, Properties.Resources.Inventory),
+                new clsItem("Slime Gel", enumMonsterDropType.Secondary, 1, Properties.Resources.Inventory),
+                new clsItem("Slime Heart", enumMonsterDropType.Tertiary, 1, Properties.Resources.Inventory),
+                new clsItem("Sticky Slime Card", enumMonsterDropType.Card, 1, Properties.Resources.Inventory)
             };
         }
 
@@ -20,9 +22,10 @@ namespace Warlords.Models
         {
             return new List<clsItem>()
             {
-                new clsItem("Rotten Flesh", 60, 1, Properties.Resources.Inventory),
-                new clsItem("Zombie Bone", 30, 1 ,Properties.Resources.Inventory),
-                new clsItem("Zombie Heart", 3, 1, Properties.Resources.Inventory)
+                new clsItem("Rotten Flesh", enumMonsterDropType.Main, 1, Properties.Resources.Inventory),
+                new clsItem("Zombie Bone", enumMonsterDropType.Secondary, 1 ,Properties.Resources.Inventory),
+                new clsItem("Zombie Heart", enumMonsterDropType.Tertiary, 1, Properties.Resources.Inventory),
+                new clsItem("Zombie Head Card", enumMonsterDropType.Card, 1, Properties.Resources.Inventory)
             };
         }
 
@@ -30,9 +33,10 @@ namespace Warlords.Models
         {
             return new List<clsItem>()
             {
-                new clsItem("Cloth", 60, 2, Properties.Resources.Inventory),
-                new clsItem("Dagger", 15, 1, Properties.Resources.Inventory),
-                new clsItem("Bandit Mask", 5, 1, Properties.Resources.Inventory)
+                new clsItem("Cloth", enumMonsterDropType.Main, 1, Properties.Resources.Inventory),
+                new clsItem("Dagger", enumMonsterDropType.Secondary, 1, Properties.Resources.Inventory),
+                new clsItem("Bandit Mask", enumMonsterDropType.Tertiary, 1, Properties.Resources.Inventory),
+                new clsItem("Crazy Bandit Card", enumMonsterDropType.Card, 1, Properties.Resources.Inventory)
             };
         }
 
@@ -40,9 +44,11 @@ namespace Warlords.Models
         {
             return new List<clsItem>()
             {
-                new clsItem("Fur", 50, 2, Properties.Resources.Inventory),
-                new clsItem("Wolf Fang", 20, 1, Properties.Resources.Inventory),
-                new clsItem("Sharp Claw", 10, 1, Properties.Resources.Inventory)
+                new clsItem("Fur", enumMonsterDropType.Main, 1, Properties.Resources.Inventory),
+                new clsItem("Wolf Fang", enumMonsterDropType.Secondary, 1, Properties.Resources.Inventory),
+                new clsItem("Sharp Claw", enumMonsterDropType.Tertiary, 1, Properties.Resources.Inventory),
+                new clsItem("Wild Wolf Card", enumMonsterDropType.Card, 1, Properties.Resources.Inventory)
+
             };
         }
     }

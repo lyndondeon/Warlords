@@ -1,7 +1,52 @@
-# ⚔️ Warlords
+# 🚀 Warlords v2.0.0 Beta
 
-**Warlords** is a text-based adventure RPG where players explore dangerous lands, battle monsters and powerful bosses, climb the Endless Tower, collect valuable loot, and strengthen their heroes. Every decision influences the journey, offering a unique adventure with each playthrough. Designed as a simple yet engaging RPG, Warlords is perfect for players who enjoy classic text-based adventures and character progression.
+**A new version is here!** 🎉
 
-> **🚧 Project Status**
->
-> Warlords is currently **under active development**. New features, monsters, classes, skills, game modes, and quality-of-life improvements are continuously being added. Expect frequent updates as the game evolves.
+This update focuses on improving the visual experience of monsters and simplifying the way game images are loaded and managed.
+
+---
+
+# ✨ New Features
+
+## 🖼️ Monster Images
+
+New images have been added for the current monsters:
+
+- 🟢 **Slime**
+- 🐺 **Wolf**
+- 🧟 **Zombie**
+- 🏴 **Bandit**
+
+Monster encounters are now more visually engaging with dedicated images for each monster.
+
+---
+
+## 🗂️ New Game Image Loader
+
+### `clsGameImage`
+
+A new `clsGameImage` class has been added to manage game images in one centralized location.
+
+The goal is to make image loading:
+
+- Easier to manage
+- Faster to implement
+- More organized
+- Easier to reuse across different forms and systems
+
+Instead of repeatedly attaching or loading images throughout the game, images can now be accessed through a centralized image loader.
+
+---
+
+# 🛠️ Code Improvements
+
+- Centralized game image management
+- Reduced repetitive image-loading code
+- Improved code organization
+- Prepared the project for future character, monster, item, and UI images
+
+---
+
+Thank you for playing **Warlords!** ⚔️
+
+More improvements and new content are coming in future updates.

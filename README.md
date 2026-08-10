@@ -5,3 +5,7 @@
 > **🚧 Project Status**
 >
 > Warlords is currently **under active development**. New features, monsters, classes, skills, game modes, and quality-of-life improvements are continuously being added. Expect frequent updates as the game evolves.
+---
+
+# Note!
+Please download all **Warlords** folder before playing it 
